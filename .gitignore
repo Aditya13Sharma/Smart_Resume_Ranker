@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Frontend (Node.js)
+node_modules/
+dist/
+build/
+
+# Static/Uploads
+uploads/
+static/
+
+# Cache
+.cache/
+*.tmp
+
+# Bat files (optional if sensitive)
+*.bat
