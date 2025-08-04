@@ -13,7 +13,7 @@ ENV/
 env/
 .venv/
 
-# Environment files
+# Backend environment
 .env
 .env.*
 
@@ -21,25 +21,23 @@ env/
 .vscode/
 *.code-workspace
 
-# OS
+# OS-specific
 .DS_Store
 Thumbs.db
 
 # Logs
 *.log
 
-# Frontend (Node.js)
-node_modules/
-dist/
-build/
-
 # Static/Uploads
-uploads/
-static/
+backend/uploads/
+backend/static/
 
 # Cache
 .cache/
 *.tmp
 
-# Bat files (optional if sensitive)
+# BAT files (optional)
 *.bat
+
+# Ignore top-level node_modules (just in case)
+node_modules/
